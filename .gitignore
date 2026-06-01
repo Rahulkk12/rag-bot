@@ -1,0 +1,29 @@
+# === SECRETS - NEVER COMMIT THESE ===
+.env
+
+# === Python cache files ===
+__pycache__/
+*.py[cod]
+*.pyc
+
+# === Virtual environment ===
+venv/
+.venv/
+env/
+
+# === Build & distribution ===
+dist/
+build/
+*.egg-info/
+
+# === IDE files ===
+.vscode/
+.idea/
+
+# === OS files ===
+.DS_Store
+Thumbs.db
+
+# === Logs ===
+*.log
+logs/
